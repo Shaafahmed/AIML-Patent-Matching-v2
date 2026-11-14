@@ -1,0 +1,42 @@
+(12) PATENT APPLICATION PUBLICATION
+(21) Application No.202699000111 A
+(22) Date of filing of Application :01/01/2026 (43) Publication Date :18/09/2026
+(54) Title of the invention : A WRAPPED
+  TITLE FOR A TEST DEVICE
+(51) International classification : G01N 1/00
+(71)Name of Applicant :
+1) Example Research Labs
+2) Second Example Labs
+  Address of Applicant : 12 Example Road,
+  Bengaluru, Karnataka
+(72)Name of Inventor :
+1) Dr. Asha Rao
+2) 李伟
+(31) Priority Document No : P-123
+(32) Priority Date :01/01/2025
+(86) International Application No : PCT/IN2026/000001
+(87) International Publication No : WO2026/000001
+(61) Patent of Addition to Application Number : NA
+(62) Divisional to Application Number : NA
+
+(12) PATENT APPLICATION PUBLICATION
+(21) Application No.202699000222 A
+(22) Date of filing of Application :02/02/2026 (43) Publication Date :18/09/2026
+(54) Title of the invention : SECOND INVENTION
+(51) International classification : H04L 1/00
+(71)Name of Applicant :
+1) First Applicant
+2) Second Applicant
+  Address of Applicant : A long address that continues
+  on the next line, Bengaluru, India
+(72)Name of Inventor :
+1) DR. JAYARAM R. POTHNIS
+2) INAMUL HASAN
+
+(12) PATENT APPLICATION PUBLICATION
+(21) incomplete entry without application number
+(54) Title of the invention : ignored
+
+(12) PATENT APPLICATION PUBLICATION
+(21) Application No.202699000222 A
+(54) Duplicate application entry

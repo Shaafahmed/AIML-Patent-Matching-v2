@@ -1,0 +1,51 @@
+{
+  "results": {
+    "total_num_results": 4,
+    "total_num_pages": 1,
+    "cluster": [
+      {
+        "result": [
+          {
+            "id": "patent/IN123456A/en",
+            "patent": {
+              "title": "Patent IN123456A",
+              "filing_date": "2020-01-15",
+              "publication_date": "2021-07-22",
+              "publication_number": "IN123456A",
+              "inventor": "Asha Rao; B Kumar",
+              "assignee": "M S Ramaiah Institute of Technology",
+              "snippet": "A source-backed candidate result."
+            }
+          },
+          {
+            "id": "patent/IN123456A/en",
+            "patent": {
+              "title": "Patent IN123456A duplicate",
+              "publication_number": "IN123456A",
+              "inventor": "Asha Rao",
+              "assignee": "M S Ramaiah Institute of Technology"
+            }
+          },
+          {
+            "id": "patent/IN654321B/en",
+            "patent": {
+              "title": "Patent IN654321B",
+              "application_number": "IN202011000222",
+              "publication_number": "IN654321B",
+              "grant_date": "2024-03-10",
+              "inventor": ["C Iyer", "D Singh"],
+              "assignee": null
+            }
+          },
+          {
+            "id": "patent/unknown/en",
+            "patent": {
+              "title": "Unnumbered source result",
+              "inventor": "E Tester"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

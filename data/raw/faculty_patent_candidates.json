@@ -1,0 +1,23 @@
+[
+  {
+    "faculty_id": "faculty-a2020ad1fd281109",
+    "faculty_name": "Dr. G. M. Madhu",
+    "faculty_department": "chemical-engineering",
+    "inventor_name": "G M, Madhu",
+    "application_number": "202647103414",
+    "publication_number": null,
+    "patent_id": "202647103414",
+    "title": "SENSOR SYSTEM FOR MEASURING PARTIAL DISCHARGE (PD) IN ELECTRICAL SWITCHGEAR CABINET APPARATUS",
+    "match_method": "normalized_exact",
+    "match_score": 1.0,
+    "source": "ipindia_patent_journal",
+    "source_url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal",
+    "association_status": "candidate_unverified",
+    "journal_number": "38/2026",
+    "journal_publication_date": "18/09/2026",
+    "journal_part": "II",
+    "original_filename": "Official Journal (38-2026) 18.09.2026) 2nd docx.pdf",
+    "journal_page_url": "https://search.ipindia.gov.in/IPOJournal/Journal/Patent",
+    "file_hash": "79eda0d550cbae7756c72459a7a9f97b66105e3cdc73f9ce379496f4f7f9487f"
+  }
+]

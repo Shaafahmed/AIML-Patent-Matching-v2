@@ -1,0 +1,30 @@
+[
+  {
+    "faculty_id": "faculty-a2020ad1fd281109",
+    "faculty_name": "Dr. G. M. Madhu",
+    "candidate_id": "faculty-a2020ad1fd281109|G M, Madhu|202647103414",
+    "application_number": "202647103414",
+    "publication_number": null,
+    "inventor_name": "G M, Madhu",
+    "patent_id": "202647103414",
+    "resolution_status": "candidate_unverified",
+    "evidence": [
+      {
+        "evidence_type": "name_match",
+        "value": "'Dr. G. M. Madhu' normalized exactly matches 'G M, Madhu'",
+        "strength": "weak",
+        "source": "candidate_generation",
+        "source_url": "https://www.msrit.edu/department/faculty.html?dept=chemical-engineering.html"
+      }
+    ],
+    "reason": "The normalized names match, but no independent identity evidence is available.",
+    "faculty_source_url": "https://www.msrit.edu/department/faculty.html?dept=chemical-engineering.html",
+    "patent_source_url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal",
+    "journal_number": "38/2026",
+    "journal_publication_date": "18/09/2026",
+    "journal_part": "II",
+    "original_filename": "Official Journal (38-2026) 18.09.2026) 2nd docx.pdf",
+    "journal_page_url": "https://search.ipindia.gov.in/IPOJournal/Journal/Patent",
+    "file_hash": "79eda0d550cbae7756c72459a7a9f97b66105e3cdc73f9ce379496f4f7f9487f"
+  }
+]
