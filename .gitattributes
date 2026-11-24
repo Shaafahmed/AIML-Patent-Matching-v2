@@ -1,0 +1,6 @@
+# Never convert line endings or diff these as text
+*.pdf binary
+*.xlsx binary
+*.png binary
+*.gz binary
+*.db binary
