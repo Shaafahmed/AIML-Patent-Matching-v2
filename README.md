@@ -41,6 +41,21 @@ confidence and why the patent is included. Spelling mistakes and titles are tole
 ("Dr. S. Rajarajeshwari" finds "Dr. S. Rajarajeswari"); similar names are listed too, closest
 first. It reads the same data as the workbook, so run `scan` and `export` first.
 
+### List patents, optionally by department
+
+```powershell
+python -m msrit_patent_intelligence patents                    # all MSRIT patents
+python -m msrit_patent_intelligence patents --department cse   # only patents with CSE faculty
+python -m msrit_patent_intelligence patents --dept chem        # chemistry + chemical-engineering
+```
+
+One block per patent, newest first: title, application number, filing date, journal, why it is
+included, and every current MSRIT faculty member on it (name, department, inventor position,
+match confidence). With `--department`, a patent is listed if any of its MSRIT inventors is in
+that department, and all of its MSRIT inventors are shown. An exact department code wins
+(`cse` is not `cse_ai_ml`); otherwise every code containing the text matches. An unknown
+department prints the list of departments with patents.
+
 Useful options:
 
 ```powershell

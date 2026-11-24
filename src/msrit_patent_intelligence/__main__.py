@@ -5,6 +5,7 @@ scan     download + parse IPO journals newest-first into data/patents.db (resuma
 export   write the Excel workbook for the other team
 all      faculty, then scan, then export
 search   list one faculty member's patents, e.g.  search Rajarajeswari
+patents  list MSRIT patents with the faculty involved, e.g.  patents --department cse
 """
 
 import argparse
@@ -15,6 +16,7 @@ from pathlib import Path
 from .discovery.client import MSRITFacultyPageClient
 from .discovery.discoverer import FacultyDiscoverer
 from .export import export_workbook
+from .listing import UnknownDepartmentError, format_listing, format_unknown_department, list_patents
 from .scan import run_scan
 from .search import format_hits, search
 
@@ -58,6 +60,14 @@ def cmd_search(args: argparse.Namespace) -> None:
     print(format_hits(query, search(query, args.db, args.faculty)))
 
 
+def cmd_patents(args: argparse.Namespace) -> None:
+    try:
+        result = list_patents(args.db, args.faculty, args.department)
+    except UnknownDepartmentError as error:
+        sys.exit(format_unknown_department(error))
+    print(format_listing(result))
+
+
 def cmd_all(args: argparse.Namespace) -> None:
     cmd_faculty(args)
     cmd_scan(args)
@@ -67,8 +77,12 @@ def cmd_all(args: argparse.Namespace) -> None:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="msrit_patent_intelligence", description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("command", choices=["faculty", "scan", "export", "all", "search"])
+    parser.add_argument("command",
+                        choices=["faculty", "scan", "export", "all", "search", "patents"])
     parser.add_argument("query", nargs="*", help="faculty name for the search command")
+    parser.add_argument("--department", "--dept",
+                        help="patents command: only patents with faculty from this department, "
+                             "e.g. cse, me, ai_ds (part of a code also works: chem)")
     parser.add_argument("--faculty", type=Path, default=FACULTY_PATH)
     parser.add_argument("--db", type=Path, default=DB_PATH)
     parser.add_argument("--cache", type=Path, default=CACHE_DIR)
@@ -93,6 +107,7 @@ def main(argv: list[str] | None = None) -> None:
         "export": cmd_export,
         "all": cmd_all,
         "search": cmd_search,
+        "patents": cmd_patents,
     }
     commands[args.command](args)
     print(f"Done in {time.monotonic() - started:.1f}s")
